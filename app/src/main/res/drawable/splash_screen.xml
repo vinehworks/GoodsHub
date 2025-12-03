@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- رنگ پس زمینه -->
+    <item android:drawable="@color/ic_goodshub_background"/>
+
+    <!-- لوگوی وسط -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/splash_icon"/>
+    </item>
+</layer-list>
